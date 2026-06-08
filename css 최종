@@ -1,0 +1,37 @@
+
+
+
+/* 전체 폰트 적용 */
+body {
+    /* 기존 background 스타일 대신 아래를 사용 */
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    
+    /* 1. 배경 이미지 설정 (파일 이름을 실제 이미지 이름으로 바꾸세요) */
+    background-image: url('image border.jpg');
+    
+    /* 2. 화면 전체를 꽉 채우되 비율 유지 */
+    background-size: cover;
+    
+    /* 3. 배경 이미지 위치 중앙 고정 */
+    background-position: center;
+    
+    /* 4. 스크롤해도 배경은 움직이지 않게 */
+    background-attachment: fixed;
+    
+    /* 배경이 반복되지 않도록 */
+    background-repeat: no-repeat;
+    
+    font-family: 'Playwrite AU SA', cursive;
+}
+
+.instruction-box {
+    text-align: right;
+    margin-right: 50px;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.5); /* 반투명한 흰색 배경 */
+    border-radius: 10px;
+    display: inline-block;
+    float: right; /* 오른쪽으로 딱 붙임 */
+}
